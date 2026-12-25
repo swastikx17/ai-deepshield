@@ -1,0 +1,459 @@
+{
+  "source": "local_evaluation",
+  "dataset_name": "test",
+  "dataset_provenance": {
+    "manifest_file": "benchmark_data\\manifest.csv",
+    "rows": 513,
+    "sources": [
+      "OwensLab/CommunityForensics-Small"
+    ],
+    "licenses": [
+      "cc-by-nc-sa-4.0"
+    ],
+    "splits": [
+      "test",
+      "val"
+    ]
+  },
+  "model_id": "Organika/sdxl-detector",
+  "architecture": "SWIN",
+  "device": "cpu",
+  "evaluated_at": "2026-12-25T11:39:35.871674+00:00",
+  "elapsed_seconds": 121.32,
+  "total_samples": 363,
+  "skipped_samples": 0,
+  "real_samples": 177,
+  "fake_samples": 186,
+  "data_integrity": {
+    "duplicate_cross_class": 0,
+    "duplicate_within_class": 0,
+    "near_duplicate_hamming_threshold": 6,
+    "near_duplicate_cross_class": 0,
+    "min_cross_class_hamming": 7,
+    "val_test_exact_overlap": 0,
+    "val_test_near_overlap": 0,
+    "min_val_test_hamming": 7
+  },
+  "metrics": {
+    "accuracy": 53.99,
+    "precision": 56.83,
+    "recall": 42.47,
+    "f1_score": 48.62,
+    "roc_auc": 50.22,
+    "false_positive_rate": 33.9,
+    "false_negative_rate": 57.53
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Real",
+      "AI-Generated"
+    ],
+    "matrix": [
+      [
+        117,
+        60
+      ],
+      [
+        107,
+        79
+      ]
+    ],
+    "tn": 117,
+    "fp": 60,
+    "fn": 107,
+    "tp": 79
+  },
+  "per_class": {
+    "Real": {
+      "precision": 52.23,
+      "recall": 66.1,
+      "f1_score": 58.35,
+      "support": 177
+    },
+    "AI-Generated": {
+      "precision": 56.83,
+      "recall": 42.47,
+      "f1_score": 48.62,
+      "support": 186
+    }
+  },
+  "calibration": {
+    "temperature": 10.0,
+    "calibrated": true,
+    "validation": {
+      "val_dataset": "val",
+      "val_samples": 150,
+      "val_skipped": 0,
+      "temperature": 10.0,
+      "raw_ece_pct": 51.47,
+      "calibrated_ece_pct": 22.74,
+      "raw_log_loss": 4.128,
+      "calibrated_log_loss": 0.8296
+    },
+    "active": {
+      "ece": 0.1728,
+      "ece_pct": 17.28,
+      "brier_score": 0.285,
+      "log_loss": 0.778,
+      "reliability_bins": [
+        {
+          "range": "0-10%",
+          "bin_low": 0.0,
+          "bin_high": 0.1,
+          "count": 0,
+          "mean_confidence": 0.0,
+          "accuracy": 0.0,
+          "gap": 0.0
+        },
+        {
+          "range": "10-20%",
+          "bin_low": 0.1,
+          "bin_high": 0.2,
+          "count": 0,
+          "mean_confidence": 0.0,
+          "accuracy": 0.0,
+          "gap": 0.0
+        },
+        {
+          "range": "20-30%",
+          "bin_low": 0.2,
+          "bin_high": 0.3,
+          "count": 0,
+          "mean_confidence": 0.0,
+          "accuracy": 0.0,
+          "gap": 0.0
+        },
+        {
+          "range": "30-40%",
+          "bin_low": 0.3,
+          "bin_high": 0.4,
+          "count": 0,
+          "mean_confidence": 0.0,
+          "accuracy": 0.0,
+          "gap": 0.0
+        },
+        {
+          "range": "40-50%",
+          "bin_low": 0.4,
+          "bin_high": 0.5,
+          "count": 0,
+          "mean_confidence": 0.0,
+          "accuracy": 0.0,
+          "gap": 0.0
+        },
+        {
+          "range": "50-60%",
+          "bin_low": 0.5,
+          "bin_high": 0.6,
+          "count": 103,
+          "mean_confidence": 54.97,
+          "accuracy": 64.08,
+          "gap": 9.11
+        },
+        {
+          "range": "60-70%",
+          "bin_low": 0.6,
+          "bin_high": 0.7,
+          "count": 140,
+          "mean_confidence": 65.09,
+          "accuracy": 53.57,
+          "gap": 11.52
+        },
+        {
+          "range": "70-80%",
+          "bin_low": 0.7,
+          "bin_high": 0.8,
+          "count": 85,
+          "mean_confidence": 73.98,
+          "accuracy": 44.71,
+          "gap": 29.28
+        },
+        {
+          "range": "80-90%",
+          "bin_low": 0.8,
+          "bin_high": 0.9,
+          "count": 35,
+          "mean_confidence": 83.8,
+          "accuracy": 48.57,
+          "gap": 35.23
+        },
+        {
+          "range": "90-100%",
+          "bin_low": 0.9,
+          "bin_high": 1.0,
+          "count": 0,
+          "mean_confidence": 0.0,
+          "accuracy": 0.0,
+          "gap": 0.0
+        }
+      ],
+      "uncertainty": {
+        "uncertain_low": 0.35,
+        "uncertain_high": 0.65,
+        "total": 363,
+        "answered_count": 187,
+        "uncertain_count": 176,
+        "coverage_pct": 51.52,
+        "uncertain_rate_pct": 48.48,
+        "selective_accuracy": 48.13,
+        "selective_f1": 28.15
+      }
+    },
+    "raw": {
+      "ece": 0.4312,
+      "ece_pct": 43.12,
+      "brier_score": 0.4413,
+      "log_loss": 3.547
+    }
+  },
+  "per_generator": [
+    {
+      "generator": "GAN_ProjectedGAN",
+      "samples": 28,
+      "detected_as_ai": 12,
+      "missed_as_real": 16,
+      "detection_rate_pct": 42.86,
+      "false_negative_rate_pct": 57.14,
+      "mean_ai_score_pct": 43.96,
+      "balanced_accuracy_pct": 54.48
+    },
+    {
+      "generator": "GAN_StyleGAN2",
+      "samples": 37,
+      "detected_as_ai": 31,
+      "missed_as_real": 6,
+      "detection_rate_pct": 83.78,
+      "false_negative_rate_pct": 16.22,
+      "mean_ai_score_pct": 57.47,
+      "balanced_accuracy_pct": 74.94
+    },
+    {
+      "generator": "LatDiff_LFM",
+      "samples": 29,
+      "detected_as_ai": 4,
+      "missed_as_real": 25,
+      "detection_rate_pct": 13.79,
+      "false_negative_rate_pct": 86.21,
+      "mean_ai_score_pct": 32.51,
+      "balanced_accuracy_pct": 39.95
+    },
+    {
+      "generator": "LatDiff_VQDiffusion",
+      "samples": 29,
+      "detected_as_ai": 4,
+      "missed_as_real": 25,
+      "detection_rate_pct": 13.79,
+      "false_negative_rate_pct": 86.21,
+      "mean_ai_score_pct": 27.51,
+      "balanced_accuracy_pct": 39.95
+    },
+    {
+      "generator": "Other_tamingTransformers",
+      "samples": 30,
+      "detected_as_ai": 6,
+      "missed_as_real": 24,
+      "detection_rate_pct": 20.0,
+      "false_negative_rate_pct": 80.0,
+      "mean_ai_score_pct": 38.35,
+      "balanced_accuracy_pct": 43.05
+    },
+    {
+      "generator": "PixDiff_glide",
+      "samples": 33,
+      "detected_as_ai": 22,
+      "missed_as_real": 11,
+      "detection_rate_pct": 66.67,
+      "false_negative_rate_pct": 33.33,
+      "mean_ai_score_pct": 51.99,
+      "balanced_accuracy_pct": 66.38
+    }
+  ],
+  "robustness": [],
+  "roc_curve": [
+    {
+      "fpr": 0.0,
+      "tpr": 0.0
+    },
+    {
+      "fpr": 0.0621,
+      "tpr": 0.0108
+    },
+    {
+      "fpr": 0.0791,
+      "tpr": 0.043
+    },
+    {
+      "fpr": 0.0904,
+      "tpr": 0.0699
+    },
+    {
+      "fpr": 0.1073,
+      "tpr": 0.086
+    },
+    {
+      "fpr": 0.1243,
+      "tpr": 0.1075
+    },
+    {
+      "fpr": 0.1582,
+      "tpr": 0.1452
+    },
+    {
+      "fpr": 0.1751,
+      "tpr": 0.1559
+    },
+    {
+      "fpr": 0.1864,
+      "tpr": 0.1667
+    },
+    {
+      "fpr": 0.209,
+      "tpr": 0.1828
+    },
+    {
+      "fpr": 0.226,
+      "tpr": 0.2043
+    },
+    {
+      "fpr": 0.2542,
+      "tpr": 0.2473
+    },
+    {
+      "fpr": 0.2712,
+      "tpr": 0.2957
+    },
+    {
+      "fpr": 0.3051,
+      "tpr": 0.3118
+    },
+    {
+      "fpr": 0.3164,
+      "tpr": 0.3656
+    },
+    {
+      "fpr": 0.3277,
+      "tpr": 0.3978
+    },
+    {
+      "fpr": 0.339,
+      "tpr": 0.4247
+    },
+    {
+      "fpr": 0.3842,
+      "tpr": 0.4462
+    },
+    {
+      "fpr": 0.435,
+      "tpr": 0.4624
+    },
+    {
+      "fpr": 0.4633,
+      "tpr": 0.4839
+    },
+    {
+      "fpr": 0.5028,
+      "tpr": 0.5054
+    },
+    {
+      "fpr": 0.5141,
+      "tpr": 0.5215
+    },
+    {
+      "fpr": 0.5254,
+      "tpr": 0.5376
+    },
+    {
+      "fpr": 0.5424,
+      "tpr": 0.5645
+    },
+    {
+      "fpr": 0.5876,
+      "tpr": 0.5753
+    },
+    {
+      "fpr": 0.6045,
+      "tpr": 0.5914
+    },
+    {
+      "fpr": 0.6215,
+      "tpr": 0.6022
+    },
+    {
+      "fpr": 0.6441,
+      "tpr": 0.6129
+    },
+    {
+      "fpr": 0.6554,
+      "tpr": 0.6398
+    },
+    {
+      "fpr": 0.678,
+      "tpr": 0.6559
+    },
+    {
+      "fpr": 0.6949,
+      "tpr": 0.6882
+    },
+    {
+      "fpr": 0.7062,
+      "tpr": 0.6989
+    },
+    {
+      "fpr": 0.7401,
+      "tpr": 0.7204
+    },
+    {
+      "fpr": 0.7571,
+      "tpr": 0.7312
+    },
+    {
+      "fpr": 0.774,
+      "tpr": 0.7527
+    },
+    {
+      "fpr": 0.7853,
+      "tpr": 0.7742
+    },
+    {
+      "fpr": 0.7966,
+      "tpr": 0.8011
+    },
+    {
+      "fpr": 0.8249,
+      "tpr": 0.8226
+    },
+    {
+      "fpr": 0.8644,
+      "tpr": 0.8441
+    },
+    {
+      "fpr": 0.887,
+      "tpr": 0.8656
+    },
+    {
+      "fpr": 0.904,
+      "tpr": 0.8871
+    },
+    {
+      "fpr": 0.9209,
+      "tpr": 0.9086
+    },
+    {
+      "fpr": 0.9492,
+      "tpr": 0.9247
+    },
+    {
+      "fpr": 0.9774,
+      "tpr": 0.957
+    },
+    {
+      "fpr": 1.0,
+      "tpr": 0.9946
+    },
+    {
+      "fpr": 1.0,
+      "tpr": 1.0
+    }
+  ],
+  "disclaimer": "Metrics reflect performance strictly on the evaluated dataset above. Model confidence scores are probabilistic estimates, not proof of authenticity."
+}

@@ -1,0 +1,9 @@
+{
+  "temperature": 10.0,
+  "uncertain_low": 0.35,
+  "uncertain_high": 0.65,
+  "source": "validation_temperature_scaling",
+  "fitted_on": "val",
+  "val_samples": 150,
+  "fitted_at": "2026-12-25T11:37:57.430108+00:00"
+}
