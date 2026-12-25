@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# Local runtime data & generated artifacts
+backend/data/
+benchmark_data/
+backend/model/*.pt
+backend/model/*.pth
+backend/model/*.safetensors
+backend/model/metrics.json
+backend/model/calibration.json
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Logs & temp
+*.log
+logs/
+.DS_Store
+Thumbs.db
